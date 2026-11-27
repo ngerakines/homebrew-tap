@@ -5,8 +5,8 @@ require_relative "../lib/atproto"
 class Atpxrpc < Formula
   DID = "did:plc:cbkjy5n7bk3ax2wplmtjofq2"
   COLLECTION = "garden.lexicon.exultant-zebra.distribution"
-  RKEY = "3mijixmkotq2c"
-  RECORD_CID = "bafyreibctzc6qeujhpnjwap62imfr7zntshbx6lwhpemrf4stwcnowqbue"
+  RKEY = "3n3civomc5k26"
+  RECORD_CID = "bafyreia6may6qywmxics66k2vxkiwwg3pvvofd43anrwzwckwbqnatvf74"
 
   def self.distribution
     @distribution ||= Atproto.get_record(DID, COLLECTION, RKEY, cid: RECORD_CID).freeze
@@ -14,7 +14,7 @@ class Atpxrpc < Formula
 
   desc "XRPC client for the AT Protocol"
   homepage "https://tangled.org/ngerakines.me/atproto-crates"
-  version "0.14.5"
+  version "0.15.0"
   license "MIT"
 
   on_macos do

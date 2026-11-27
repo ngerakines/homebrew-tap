@@ -5,8 +5,8 @@ require_relative "../lib/atproto"
 class Atptid < Formula
   DID = "did:plc:cbkjy5n7bk3ax2wplmtjofq2"
   COLLECTION = "garden.lexicon.exultant-zebra.distribution"
-  RKEY = "3mijixeitui2c"
-  RECORD_CID = "bafyreig4ngf6kov2mo2dp7gb63gesvps4efysoe4vlf7fmjak5w56n3t5m"
+  RKEY = "3n3civmslhs26"
+  RECORD_CID = "bafyreiac6dcfbt7ilvrpikn4rggpebnqguvypxs6m5nqp4vicenjorukcy"
 
   def self.distribution
     @distribution ||= Atproto.get_record(DID, COLLECTION, RKEY, cid: RECORD_CID).freeze
@@ -14,7 +14,7 @@ class Atptid < Formula
 
   desc "ATProtocol TID generator and parser"
   homepage "https://tangled.org/ngerakines.me/atproto-crates"
-  version "0.14.5"
+  version "0.15.0"
   license "MIT"
 
   on_macos do

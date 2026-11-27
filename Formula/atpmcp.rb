@@ -5,8 +5,8 @@ require_relative "../lib/atproto"
 class Atpmcp < Formula
   DID = "did:plc:cbkjy5n7bk3ax2wplmtjofq2"
   COLLECTION = "garden.lexicon.exultant-zebra.distribution"
-  RKEY = "3mijix6foqq2c"
-  RECORD_CID = "bafyreiclgfg2vcuvz7hxgsttw7se4rxdvkpblfudcov5pwggjylsv244u4"
+  RKEY = "3n3civqekwk26"
+  RECORD_CID = "bafyreiadrmm5jf4na2o4jefpdrdigffquuclsvfrfqmetqpzhtsp4ogmqu"
 
   def self.distribution
     @distribution ||= Atproto.get_record(DID, COLLECTION, RKEY, cid: RECORD_CID).freeze
@@ -14,7 +14,7 @@ class Atpmcp < Formula
 
   desc "MCP server for the AT Protocol"
   homepage "https://tangled.org/ngerakines.me/atproto-crates"
-  version "0.14.5"
+  version "0.15.0"
   license "MIT"
 
   on_macos do
