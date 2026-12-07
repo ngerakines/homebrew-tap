@@ -97,9 +97,9 @@ module Atproto
   #
   # @param did [String] the repo DID (e.g. "did:plc:...")
   # @param cid [String] the blob CID
-  # @param pds [String] the PDS base URL (default: pds.cauda.cloud)
+  # @param pds [String] the PDS base URL (default: vesuvius.pyroclastic.cloud)
   # @return [String] the full getBlob URL
-  def self.blob_url(did, cid, pds: "https://pds.cauda.cloud")
+  def self.blob_url(did, cid, pds: "https://vesuvius.pyroclastic.cloud")
     params = URI.encode_www_form(did: did, cid: cid)
     "#{pds}/xrpc/com.atproto.sync.getBlob?#{params}"
   end
@@ -110,9 +110,9 @@ module Atproto
   # @param collection [String] the collection NSID
   # @param rkey [String] the record key
   # @param cid [String, nil] optional CID to pin to a specific record version
-  # @param pds [String] the PDS base URL (default: pds.cauda.cloud)
+  # @param pds [String] the PDS base URL (default: vesuvius.pyroclastic.cloud)
   # @return [Hash] the parsed JSON response
-  def self.get_record(did, collection, rkey, cid: nil, pds: "https://pds.cauda.cloud")
+  def self.get_record(did, collection, rkey, cid: nil, pds: "https://vesuvius.pyroclastic.cloud")
     query = { repo: did, collection: collection, rkey: rkey }
     query[:cid] = cid if cid
     uri = URI("#{pds}/xrpc/com.atproto.repo.getRecord?#{URI.encode_www_form(query)}")

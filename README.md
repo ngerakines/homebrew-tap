@@ -27,7 +27,7 @@ brew install ngerakines/tap/atpxrpc
 
 ## How it works
 
-Binaries are hosted on ATProto PDS blob storage at `pds.cauda.cloud`, not GitHub Releases. Each binary is uploaded as a blob and referenced by a content-addressed CID.
+Binaries are hosted on ATProto PDS blob storage at `vesuvius.pyroclastic.cloud`, the PDS for `did:plc:cbkjy5n7bk3ax2wplmtjofq2`, not GitHub Releases. Each binary is uploaded as a blob and referenced by a content-addressed CID.
 
 The formula resolves binaries through a two-step process:
 
